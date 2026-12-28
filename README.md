@@ -8,7 +8,7 @@ This business card lights up when tapped against a phone! During the design, I t
 JLCPCB Total Price: $18.94
 
 ## Project Screenshots
-![alt text](image-2.png)
-![alt text](image-3.png)
-![alt text](image.png)
-![alt text](image-1.png)
+![3d front](image-6.png)
+![3d back](image-7.png)
+![schematic](image-5.png)
+![pcb editor](image-8.png)
